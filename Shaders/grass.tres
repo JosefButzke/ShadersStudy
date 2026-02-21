@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://blw5xteluo4bf"]
+
+[ext_resource type="Shader" uid="uid://baiyie55lhdyr" path="res://Shaders/grass.gdshader" id="1_evgv8"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_evgv8")
+shader_parameter/BASE_COLOUR = Color(1, 0.4862745, 0, 1)
+shader_parameter/TIP_COLOUR = Color(1, 0.8117647, 0, 1)
+shader_parameter/C21 = Color(0, 0, 0, 1)
+shader_parameter/C22 = Color(0.6691712, 0.3353835, 0, 1)

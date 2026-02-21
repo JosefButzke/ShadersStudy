@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ch37irobby31l"]
+
+[ext_resource type="Shader" uid="uid://csk8fpq6tw6j2" path="res://Shaders/clouds.gdshader" id="1_560bq"]
+[ext_resource type="Texture2D" uid="uid://ckbmvq04vaipf" path="res://Shaders/Outputs/cloud_texture.png" id="2_iqols"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_560bq")
+shader_parameter/_texture = ExtResource("2_iqols")
+shader_parameter/base_colour = Color(1, 1, 1, 1)
+shader_parameter/detail_colour = Color(1, 1, 1, 1)
+shader_parameter/texture_intensity = 1.0
+shader_parameter/animation_speed = 0.5000000074506

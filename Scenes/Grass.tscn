@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://yal3oamhfbqq"]
+
+[ext_resource type="Material" uid="uid://blw5xteluo4bf" path="res://Shaders/grass.tres" id="1_k1ews"]
+[ext_resource type="Script" uid="uid://h5mh1s16aj08" path="res://Scripts/GrassGenerator.gd" id="2_6dki7"]
+[ext_resource type="Material" uid="uid://bq6l4jv1wc5g5" path="res://Materials/new_standard_material_3d.tres" id="3_0seqj"]
+[ext_resource type="Material" uid="uid://ch37irobby31l" path="res://Shaders/clouds.tres" id="4_6dki7"]
+[ext_resource type="Script" uid="uid://52qjt05lw256" path="res://Scripts/cloud.gd" id="5_0seqj"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ap7ch"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ap7ch"]
+
+[sub_resource type="Sky" id="Sky_u6xfd"]
+
+[sub_resource type="Environment" id="Environment_u6xfd"]
+background_mode = 1
+background_color = Color(0.3624901, 0.89544994, 0.9999998, 1)
+sky = SubResource("Sky_u6xfd")
+ambient_light_source = 2
+ambient_light_color = Color(0.5989926, 0.926908, 0.81360567, 1)
+ambient_light_energy = 0.43
+reflected_light_source = 1
+fog_enabled = true
+fog_mode = 1
+fog_density = 0.4536
+fog_sky_affect = 0.0
+volumetric_fog_sky_affect = 0.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_0seqj"]
+
+[node name="Grass" type="Node3D" unique_id=635276306]
+
+[node name="MultiMeshInstance3D" type="MultiMeshInstance3D" parent="." unique_id=1927034379]
+material_override = ExtResource("1_k1ews")
+script = ExtResource("2_6dki7")
+material = ExtResource("1_k1ews")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1865994329]
+transform = Transform3D(-1, 3.5527137e-15, 8.7422784e-08, 4.0412004e-08, 0.8867448, 0.46225944, -7.752169e-08, 0.46225944, -0.8867448, -0.24085426, 3.2616243, -6.6616974)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1168341353]
+transform = Transform3D(1, 0, 0, 0, -0.29529113, 0.95540744, 0, -0.95540744, -0.29529113, 0, 0, -5.049674)
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=221155795]
+transform = Transform3D(365.68457, 0, 0, 0, 1, 0, 0, 0, 27554.178, 0.9821701, -7.090557, 0.98218536)
+material_override = ExtResource("3_0seqj")
+mesh = SubResource("PlaneMesh_ap7ch")
+
+[node name="Player" type="MeshInstance3D" parent="." unique_id=1129438469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2215989, 0)
+mesh = SubResource("CapsuleMesh_ap7ch")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=680960717]
+environment = SubResource("Environment_u6xfd")
+
+[node name="Cloud" type="MeshInstance3D" parent="." unique_id=146423720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -161.15692, 104.46296, 233.20099)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud2" type="MeshInstance3D" parent="." unique_id=1279296036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -280.1079, 88.78129, -283.327)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud3" type="MeshInstance3D" parent="." unique_id=2029865016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.04935, 79.75425, 151.30054)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud4" type="MeshInstance3D" parent="." unique_id=1565036377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88.09363, 79.75425, -282.34308)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud5" type="MeshInstance3D" parent="." unique_id=1220217746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 372.17468, 88.78129, -167.29752)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud6" type="MeshInstance3D" parent="." unique_id=2021384678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 250.22507, 79.75425, 130.51534)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud7" type="MeshInstance3D" parent="." unique_id=1301690220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -669.4904, 79.75425, 11.940567)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud8" type="MeshInstance3D" parent="." unique_id=1404348393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279.17584, 88.78129, -16.719452)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud9" type="MeshInstance3D" parent="." unique_id=1196759175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -436.96658, 79.75425, 418.86777)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud10" type="MeshInstance3D" parent="." unique_id=885731922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272.37183, 79.75425, 508.6291)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud11" type="MeshInstance3D" parent="." unique_id=401338179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.42596, 79.75425, -429.07272)
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")
+
+[node name="Cloud12" type="MeshInstance3D" parent="." unique_id=2141240889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 682.50543, 106.169205, 325.09885)
+top_level = true
+material_override = ExtResource("4_6dki7")
+cast_shadow = 0
+extra_cull_margin = 20.0
+mesh = SubResource("SphereMesh_0seqj")
+script = ExtResource("5_0seqj")

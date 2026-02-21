@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dvdst6fhaok5g"]
+
+[ext_resource type="Shader" uid="uid://boa0oj55kg1o8" path="res://Shaders/alert_signal_shader.gdshader" id="1_ihkbn"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ihkbn")
