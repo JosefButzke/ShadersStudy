@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dmlngolmpcmow"]
+
+[ext_resource type="PackedScene" uid="uid://brm3v1n04xqsi" path="res://Models/dinosaurSpiker.glb" id="1_cumfm"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cumfm"]
+
+[sub_resource type="Sky" id="Sky_cumfm"]
+sky_material = SubResource("ProceduralSkyMaterial_cumfm")
+
+[sub_resource type="Environment" id="Environment_cumfm"]
+background_mode = 2
+background_color = Color(0, 1, 0.98039216, 1)
+sky = SubResource("Sky_cumfm")
+ambient_light_color = Color(0.29410878, 0.9999998, 0.9153285, 1)
+ambient_light_energy = 0.0
+
+[node name="Ligthing" type="Node3D" unique_id=67325335]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2042388840]
+environment = SubResource("Environment_cumfm")
+
+[node name="dinosaurSpiker" parent="." unique_id=264576527 instance=ExtResource("1_cumfm")]

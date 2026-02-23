@@ -1,7 +1,7 @@
 extends MultiMeshInstance3D
 
 const NUM_GRASS := 512 * 1024
-const GRASS_PATCH_SIZE := 100.0
+const GRASS_PATCH_SIZE := 200.0
 @export var material: ShaderMaterial
 
 func build_grass_multimesh(base_mesh: Mesh, num_grass: int) -> MultiMesh:
@@ -87,4 +87,5 @@ func _ready():
 	for i in NUM_GRASS:
 		var x := randf_range(-GRASS_PATCH_SIZE, GRASS_PATCH_SIZE)
 		var z := randf_range(-GRASS_PATCH_SIZE, GRASS_PATCH_SIZE)
-		mm.set_instance_transform(i, Transform3D(Basis(), Vector3(x, 0.0, z)))
+		if Vector2.ZERO.distance_to(Vector2(x, z)) <= GRASS_PATCH_SIZE:
+			mm.set_instance_transform(i, Transform3D(Basis(), Vector3(x, 0.0, z)))

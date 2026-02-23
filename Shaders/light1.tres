@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ct51jip74kt3u"]
+
+[ext_resource type="Shader" uid="uid://b5x1rmq0f0k15" path="res://Shaders/light1.gdshader" id="1_7d7uj"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7d7uj")
+shader_parameter/skyColour = Color(0, 0.3529412, 0.7058824, 1)
+shader_parameter/groundColour = Color(0.7058824, 0.3529412, 0.11764706, 1)
+shader_parameter/lightColour = Color(1, 1, 1, 1)
