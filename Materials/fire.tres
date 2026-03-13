@@ -1,0 +1,55 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cxk2n1qm3q0g1"]
+
+[ext_resource type="Shader" uid="uid://82cqduvksdnr" path="res://Shaders/fire.tres" id="1_gf5tp"]
+[ext_resource type="Texture2D" uid="uid://djam8caf6fall" path="res://Images/Noise/T_Noise_HU85k.png" id="2_dgwj7"]
+
+[sub_resource type="Gradient" id="Gradient_qak5n"]
+offsets = PackedFloat32Array(0, 0.4125, 0.6041667, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 0.2627451, 0.2627451, 0.7882353, 1, 0.77254903, 0.2784314, 1, 1.2003384, 0.4537381, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_h1t6j"]
+gradient = SubResource("Gradient_qak5n")
+
+[sub_resource type="Gradient" id="Gradient_2ktbt"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_eylpi"]
+gradient = SubResource("Gradient_2ktbt")
+fill_from = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_h1t6j"]
+offsets = PackedFloat32Array(0, 0.3761062, 0.6858407, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.54973817, 0.54973817, 0.54973817, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2ktbt"]
+gradient = SubResource("Gradient_h1t6j")
+fill_to = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_dgwj7"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_kxiun"]
+gradient = SubResource("Gradient_dgwj7")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_kxiun"]
+offsets = PackedFloat32Array(0.0044247787, 0.29646018, 0.6415929, 0.80088496, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0.21837278, 0.21837278, 0.21837278, 1, 0.3552632, 0.3552632, 0.3552632, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qak5n"]
+gradient = SubResource("Gradient_kxiun")
+fill_from = Vector2(1, 1)
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_gf5tp")
+shader_parameter/Displacemen_Speed = Vector2(0, 1)
+shader_parameter/Displacement_Scale = Vector2(1, 1)
+shader_parameter/Displacement_Texture = SubResource("GradientTexture2D_2ktbt")
+shader_parameter/Displacement_Intensity = 0.2
+shader_parameter/Speed = Vector2(0.3, 1.4)
+shader_parameter/Scale = Vector2(3, 1)
+shader_parameter/Fire_Texture = ExtResource("2_dgwj7")
+shader_parameter/Fire_Add = SubResource("GradientTexture2D_kxiun")
+shader_parameter/Fire_Substract = SubResource("GradientTexture2D_qak5n")
+shader_parameter/Colour_Pallete = SubResource("GradientTexture1D_h1t6j")
+shader_parameter/Disappear_Texture = SubResource("GradientTexture2D_eylpi")
+shader_parameter/Step = 1.0

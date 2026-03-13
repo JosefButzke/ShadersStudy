@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://jed7mbwr184j"]
+
+[ext_resource type="Shader" uid="uid://dxlne7j7qivv" path="res://Shaders/Shock.tres" id="1_qt6ey"]
+[ext_resource type="Texture2D" uid="uid://d3huqoyb6whgx" path="res://Images/Noise/T_Noise56ko.png" id="2_5yvd1"]
+
+[sub_resource type="Gradient" id="Gradient_5yvd1"]
+colors = PackedColorArray(0.97185516, 11.417702, 11.417702, 1, 0.39906132, 11.178792, 11.178792, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6ee31"]
+gradient = SubResource("Gradient_5yvd1")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_qt6ey")
+shader_parameter/Deform_Speed = 0.3
+shader_parameter/Shock_Scale = 0.2
+shader_parameter/Speed = 0.2
+shader_parameter/ShockNoise = ExtResource("2_5yvd1")
+shader_parameter/Shock_Colour = SubResource("GradientTexture2D_6ee31")

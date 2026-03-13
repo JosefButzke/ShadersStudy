@@ -5,7 +5,7 @@
 [resource]
 render_priority = 0
 shader = ExtResource("1_evgv8")
-shader_parameter/BASE_COLOUR = Color(1, 0.4862745, 0, 1)
-shader_parameter/TIP_COLOUR = Color(1, 0.8117647, 0, 1)
+shader_parameter/BASE_COLOUR = Color(1, 0.39814007, 0.7248292, 1)
+shader_parameter/TIP_COLOUR = Color(1, 0.75083685, 0.8540867, 1)
 shader_parameter/C21 = Color(0, 0, 0, 1)
-shader_parameter/C22 = Color(0.6691712, 0.3353835, 0, 1)
+shader_parameter/C22 = Color(0.6986455, 0.00070001365, 0.7600168, 1)
