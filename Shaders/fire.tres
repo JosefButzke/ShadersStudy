@@ -18,7 +18,7 @@ texture_repeat = 2
 output_port_for_preview = 0
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_8gvjm"]
-size = Vector2(1975.9999, 991)
+size = Vector2(1972.0072, 992.3311)
 title = "BASE"
 tint_color_enabled = true
 tint_color = Color(1, 0.38671875, 0.38671875, 0.7490196)
@@ -248,11 +248,11 @@ nodes/fragment/3/position = Vector2(1900, -140)
 nodes/fragment/4/node = SubResource("VisualShaderNodeUVFunc_8gvjm")
 nodes/fragment/4/position = Vector2(960, -400)
 nodes/fragment/5/node = SubResource("VisualShaderNodeVec2Parameter_8gvjm")
-nodes/fragment/5/position = Vector2(220, -440)
+nodes/fragment/5/position = Vector2(223.99301, -441.331)
 nodes/fragment/6/node = SubResource("VisualShaderNodeInput_ai175")
-nodes/fragment/6/position = Vector2(200, -120)
+nodes/fragment/6/position = Vector2(203.993, -121.331)
 nodes/fragment/7/node = SubResource("VisualShaderNodeVectorOp_pqesc")
-nodes/fragment/7/position = Vector2(640, -340)
+nodes/fragment/7/position = Vector2(642.662, -341.33102)
 nodes/fragment/8/node = SubResource("VisualShaderNodeUVFunc_k8n7t")
 nodes/fragment/8/position = Vector2(1320, -360)
 nodes/fragment/9/node = SubResource("VisualShaderNodeVec2Parameter_a1htw")

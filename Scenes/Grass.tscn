@@ -2,7 +2,7 @@
 
 [ext_resource type="Material" uid="uid://blw5xteluo4bf" path="res://Shaders/grass.tres" id="1_k1ews"]
 [ext_resource type="Script" uid="uid://h5mh1s16aj08" path="res://Scripts/GrassGenerator.gd" id="2_6dki7"]
-[ext_resource type="Material" uid="uid://bq6l4jv1wc5g5" path="res://Materials/new_standard_material_3d.tres" id="3_0seqj"]
+[ext_resource type="Material" uid="uid://bq6l4jv1wc5g5" path="res://Materials/floor.tres" id="3_0seqj"]
 [ext_resource type="Material" uid="uid://ch37irobby31l" path="res://Shaders/clouds.tres" id="4_6dki7"]
 [ext_resource type="Script" uid="uid://52qjt05lw256" path="res://Scripts/cloud.gd" id="5_0seqj"]
 

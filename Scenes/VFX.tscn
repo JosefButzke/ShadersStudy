@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://0vrcrgejak7f"]
 
 [ext_resource type="PackedScene" uid="uid://duacyf0wx4bwp" path="res://Scenes/Fire.tscn" id="1_knoui"]
-[ext_resource type="PackedScene" uid="uid://csx1pysxspv88" path="res://Scenes/ShockPilar.tscn" id="2_v7a8s"]
-[ext_resource type="Material" uid="uid://bq6l4jv1wc5g5" path="res://Materials/new_standard_material_3d.tres" id="3_bc7up"]
-[ext_resource type="PackedScene" uid="uid://cx4a7rgws6iwi" path="res://Scenes/Clouds.tscn" id="4_0s5yq"]
+[ext_resource type="PackedScene" uid="uid://csx1pysxspv88" path="res://Scenes/Lighting.tscn" id="2_v7a8s"]
+[ext_resource type="Material" uid="uid://bq6l4jv1wc5g5" path="res://Materials/floor.tres" id="3_bc7up"]
+[ext_resource type="PackedScene" uid="uid://dcrpslxsnu32c" path="res://Scenes/IceShoot.tscn" id="4_0s5yq"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_v7a8s"]
 
@@ -19,13 +19,7 @@ volumetric_fog_density = 0.0224
 
 [node name="VFX" type="Node3D" unique_id=78902247]
 
-[node name="Fire" parent="." unique_id=1191766726 instance=ExtResource("1_knoui")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 13.842927)
-
-[node name="Fire_Pilar" parent="." unique_id=2094400342 instance=ExtResource("2_v7a8s")]
-transform = Transform3D(-0.5, 4.371139e-08, 0, -4.371139e-08, -0.5, 0, 0, 0, 0.5, -2.1381073, 10.24939, -9.113159)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=773851941]
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=773851941]
 transform = Transform3D(100, 0, 0, 0, 1, 0, 0, 0, 100, 0, 0, 0)
 material_override = ExtResource("3_bc7up")
 mesh = SubResource("PlaneMesh_v7a8s")
@@ -33,14 +27,15 @@ mesh = SubResource("PlaneMesh_v7a8s")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=669927437]
 transform = Transform3D(1, 0, 0, 0, 0.59674317, 0.8024323, 0, -0.8024323, 0.59674317, 0, 0, 0)
 
-[node name="Clouds" parent="DirectionalLight3D" unique_id=843272687 instance=ExtResource("4_0s5yq")]
-transform = Transform3D(0.345, 0, 0, 0, 0.21098159, -0.27296847, 0, 0.27296847, 0.21098159, -0.9878874, 16.039448, 6.091622)
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1511940229]
 environment = SubResource("Environment_bc7up")
 
-[node name="Fire_Pilar2" parent="." unique_id=1244468148 instance=ExtResource("2_v7a8s")]
-transform = Transform3D(-0.5, 4.371139e-08, 0, -4.371139e-08, -0.5, 0, 0, 0, 0.5, 0, 11.2799835, -15.989578)
+[node name="Fire" parent="." unique_id=1191766726 instance=ExtResource("1_knoui")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 13.842927)
+visible = false
 
-[node name="Fire_Pilar3" parent="." unique_id=1901019494 instance=ExtResource("2_v7a8s")]
-transform = Transform3D(-0.5, 4.371139e-08, 0, -4.371139e-08, -0.5, 0, 0, 0, 0.5, 1.4543552, 11.467768, -2.262197)
+[node name="Lighting" parent="." unique_id=2094400342 instance=ExtResource("2_v7a8s")]
+transform = Transform3D(0.9999997, 0, 0, 0, 0.9999999, 1.8626451e-09, 0, -1.8626451e-09, 0.9999999, 0, 0, 0)
+visible = false
+
+[node name="IceShoot" parent="." unique_id=1089476424 instance=ExtResource("4_0s5yq")]

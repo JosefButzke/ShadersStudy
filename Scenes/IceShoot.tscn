@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dcrpslxsnu32c"]
+
+[ext_resource type="PackedScene" uid="uid://b0axncaf0belo" path="res://Models/Form1.glb" id="1_k36de"]
+
+[node name="IceShoot" type="Node3D" unique_id=1089476424]
+
+[node name="Form1" parent="." unique_id=1625128282 instance=ExtResource("1_k36de")]
+
+[node name="Form1" parent="Form1" unique_id=1673400322 instance=ExtResource("1_k36de")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.5995016)
+
+[node name="Form1" parent="Form1/Form1" unique_id=1671288896 instance=ExtResource("1_k36de")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.6122036)

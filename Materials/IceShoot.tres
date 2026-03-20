@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://de5i5nk34lvq8"]
+
+[ext_resource type="Shader" uid="uid://yvc7rrlepmyo" path="res://Shaders/IceShoot.tres" id="1_l5g0x"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_l5g0x")
+shader_parameter/Speed = 10.0

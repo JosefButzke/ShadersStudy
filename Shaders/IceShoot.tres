@@ -1,0 +1,57 @@
+[gd_resource type="VisualShader" format=3 uid="uid://yvc7rrlepmyo"]
+
+[ext_resource type="Texture2D" uid="uid://vip3n17i6p6p" path="res://Images/Noise/T_VFX_Spiral07.jpg" id="1_5nmw7"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_5nmw7"]
+output_port_for_preview = 0
+expanded_output_ports = [0]
+texture = ExtResource("1_5nmw7")
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeColorConstant" id="VisualShaderNodeColorConstant_u236e"]
+output_port_for_preview = 0
+constant = Color(0, 1, 1, 1)
+
+[sub_resource type="VisualShaderNodeColorOp" id="VisualShaderNodeColorOp_h8qdd"]
+
+[sub_resource type="VisualShaderNodeRotationByAxis" id="VisualShaderNodeRotationByAxis_5nmw7"]
+default_input_values = [0, Vector3(0, 0, 0), 1, 10.0, 2, Vector3(0, 0, 1)]
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_4fimj"]
+input_name = "vertex"
+
+[sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_75a6b"]
+input_name = "time"
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_u236e"]
+default_input_values = [0, 0.0, 1, 10.0]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_h8qdd"]
+parameter_name = "Speed"
+default_value = 1.0
+
+[resource]
+modes/cull = 2
+flags/depth_prepass_alpha = true
+flags/unshaded = true
+nodes/vertex/0/position = Vector2(1100, 80)
+nodes/vertex/2/node = SubResource("VisualShaderNodeRotationByAxis_5nmw7")
+nodes/vertex/2/position = Vector2(780, 460)
+nodes/vertex/3/node = SubResource("VisualShaderNodeInput_4fimj")
+nodes/vertex/3/position = Vector2(480, 280)
+nodes/vertex/4/node = SubResource("VisualShaderNodeInput_75a6b")
+nodes/vertex/4/position = Vector2(160, 440)
+nodes/vertex/5/node = SubResource("VisualShaderNodeFloatOp_u236e")
+nodes/vertex/5/position = Vector2(508.54785, 485.92798)
+nodes/vertex/6/node = SubResource("VisualShaderNodeFloatParameter_h8qdd")
+nodes/vertex/6/position = Vector2(160, 580)
+nodes/vertex/connections = PackedInt32Array(3, 0, 2, 0, 2, 0, 0, 0, 4, 0, 5, 0, 6, 0, 5, 1, 5, 0, 2, 1)
+nodes/fragment/0/position = Vector2(480, 320)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture_5nmw7")
+nodes/fragment/2/position = Vector2(-680, 360)
+nodes/fragment/8/node = SubResource("VisualShaderNodeColorConstant_u236e")
+nodes/fragment/8/position = Vector2(-440, -20)
+nodes/fragment/9/node = SubResource("VisualShaderNodeColorOp_h8qdd")
+nodes/fragment/9/position = Vector2(-54.217457, 135.48682)
+nodes/fragment/connections = PackedInt32Array(2, 1, 0, 1, 8, 0, 9, 0, 2, 0, 9, 1, 9, 0, 0, 0)

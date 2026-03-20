@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://w1c5ymgtglkj" path="res://Models/Fire_Pilar.glb" id="1_5v44n"]
 [ext_resource type="Material" uid="uid://jed7mbwr184j" path="res://Materials/Shock.tres" id="2_5wqd8"]
 
-[node name="Fire_Pilar" unique_id=2094400342 instance=ExtResource("1_5v44n")]
+[node name="Lighting" unique_id=2094400342 instance=ExtResource("1_5v44n")]
 
 [node name="Cylinder" parent="." index="0" unique_id=1697578513]
 surface_material_override/0 = ExtResource("2_5wqd8")
